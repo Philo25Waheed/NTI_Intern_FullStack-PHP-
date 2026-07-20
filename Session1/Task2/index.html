@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Appointment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <img src="doctor.jpg" alt="Doctor">
+    </div>
+
+    <div class="right">
+
+        <h1>Doctor Appointment Form</h1>
+        <hr>
+
+        <form>
+
+            <table>
+
+                <tr>
+                    <td>Appointment Date</td>
+                    <td><input type="date"></td>
+                </tr>
+
+                <tr>
+                    <td>Appointment Time</td>
+                    <td><input type="time"></td>
+                </tr>
+
+                <tr>
+                    <td>Name</td>
+                    <td>
+                        <input type="text" placeholder="First">
+                        <input type="text" placeholder="Last">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Gender</td>
+                    <td>
+                        <input type="radio" name="gender"> Male
+                        <input type="radio" name="gender"> Female
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Phone</td>
+                    <td>
+                        <input type="tel" placeholder="#####">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Address</td>
+                    <td>
+                        <input type="text" placeholder="City">
+                        <input type="text" placeholder="State">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Your Query</td>
+                    <td>
+                        <textarea rows="5"></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Appointment Type</td>
+                    <td>
+                        <input type="checkbox"> Cervix Checkup <br>
+                        <input type="checkbox"> Heart Checkup <br>
+                        <input type="checkbox"> Eye Check-up <br>
+                        <input type="checkbox"> Hearing Test
+                    </td>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td>
+                        <input type="submit" value="Send">
+                    </td>
+                </tr>
+
+            </table>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
